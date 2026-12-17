@@ -27,7 +27,7 @@ ipasn-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite
 
 [Remote Proxy]
 # 只在个人副本中把下方网址换成妙妙屋X的 Loon 节点订阅链接。
-妙妙屋X订阅 = https://example.invalid/loon,parser-enabled=false,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false
+妙妙屋X订阅 = https://example.invalid/loon,parser-enabled=false,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/miaomiaowu-x-v2.png
 
 [Remote Filter]
 All = NameRegex,妙妙屋X订阅,FilterKey="."
