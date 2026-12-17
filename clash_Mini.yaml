@@ -16,8 +16,8 @@ log-level: info
 ipv6: false
 udp: true
 geox-url:
-  mmdb: https://geodata.kelee.one/Country-Masaiki.mmdb
-  asn: https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb
+  mmdb: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
+  asn: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb
 profile:
   store-selected: true
   store-fake-ip: true
