@@ -43,8 +43,9 @@ sniffer:
   force-domain:
     - +.v2ex.com
   skip-domain:
+    - Mijia Cloud
     - +.mijia.com
-    - +.io.mijia.com
+    - +.push.apple.com
 tun:
   enable: false
   stack: mixed
