@@ -31,15 +31,17 @@ ipasn-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite
 
 [Remote Filter]
 All = NameRegex,妙妙屋X订阅,FilterKey="."
-HK = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇭🇰|香港|(\b(HK|Hong)\b)"
-US = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇺🇸|美国|洛杉矶|圣何塞|(\b(US|United States)\b)"
+HK = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇭🇰|香港|(^|[^a-z])(HKG?|Hong)([^a-z]|$)"
+JP = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇯🇵|日本|东京|東京|大阪|Japan|Tokyo|Osaka|(^|[^a-z])JPN?([^a-z]|$)"
+US = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇺🇸|美国|洛杉矶|圣何塞|(^|[^a-z])(USA?|United States)([^a-z]|$)"
 
 [Proxy Group]
 妙妙屋X = select,All,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/miaomiaowu-x-v2.png
-AI服务 = select,妙妙屋X,香港节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/OpenAI.png
-苹果服务 = select,DIRECT,妙妙屋X,香港节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Apple.png
-国外媒体 = select,妙妙屋X,香港节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/YouTube.png
+AI服务 = select,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/OpenAI.png
+苹果服务 = select,DIRECT,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Apple.png
+国外媒体 = select,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/YouTube.png
 香港节点 = select,HK,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Hong_Kong.png
+日本节点 = select,JP,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Japan.png
 美国节点 = select,US,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/United_States.png
 
 [Rule]
