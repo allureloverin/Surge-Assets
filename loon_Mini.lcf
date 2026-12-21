@@ -31,9 +31,9 @@ ipasn-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite
 
 [Remote Filter]
 All = NameRegex,妙妙屋X订阅,FilterKey="."
-HK = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇭🇰|香港|(^|[^a-z])(HKG?|Hong)([^a-z]|$)"
-JP = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇯🇵|日本|东京|東京|大阪|Japan|Tokyo|Osaka|(^|[^a-z])JPN?([^a-z]|$)"
-US = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇺🇸|美国|洛杉矶|圣何塞|(^|[^a-z])(USA?|United States)([^a-z]|$)"
+HK = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇭🇰|香港|(\b(HK|Hong)\b)"
+JP = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇯🇵|日本|东京|大阪|(\b(JP|Japan)\b)"
+US = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇺🇸|美国|洛杉矶|圣何塞|(\b(US|United States)\b)"
 
 [Proxy Group]
 妙妙屋X = select,All,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/miaomiaowu-x-v2.png
