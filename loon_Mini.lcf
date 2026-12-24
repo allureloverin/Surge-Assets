@@ -38,6 +38,7 @@ US = NameRegex,妙妙屋X订阅,FilterKey="(?i)🇺🇸|美国|洛杉矶|圣何�
 [Proxy Group]
 妙妙屋X = select,All,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/miaomiaowu-x-v2.png
 AI服务 = select,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/OpenAI.png
+加密货币 = select,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Cryptocurrency_3.png
 苹果服务 = select,DIRECT,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Apple.png
 国外媒体 = select,妙妙屋X,香港节点,日本节点,美国节点,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/YouTube.png
 香港节点 = select,HK,img-url=https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Hong_Kong.png
@@ -53,6 +54,8 @@ https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Direct.list,policy=DIR
 https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Lan.list,policy=DIRECT,tag=Lan,enabled=true
 https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Reject.list,policy=REJECT,tag=Reject,enabled=true
 https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/AI.list,policy=AI服务,tag=AI,enabled=true
+https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/rules/loon/AI-Extra.list,policy=AI服务,tag=AI-Extra,enabled=true
+https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/rules/loon/Crypto.list,policy=加密货币,tag=Crypto,enabled=true
 https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Apple.list,policy=苹果服务,tag=Apple,enabled=true
 https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/YouTube.list,policy=国外媒体,tag=YouTube,enabled=true
 https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Netflix.list,policy=国外媒体,tag=Netflix,enabled=true
