@@ -1,0 +1,58 @@
+# AI-Extra | 2026-12-24 | Supplement to Rabbit-Spec AIGC.list
+# AI products, model services and developer tools. Use the same AI policy.
+
+# Assistants
+DOMAIN-SUFFIX,abacus.ai
+DOMAIN-SUFFIX,chathub.gg
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,t3.chat
+DOMAIN-SUFFIX,venice.ai
+DOMAIN-SUFFIX,z.ai
+
+# Coding
+DOMAIN-SUFFIX,aider.chat
+DOMAIN-SUFFIX,emergent.sh
+DOMAIN-SUFFIX,greptile.com
+DOMAIN-SUFFIX,openhands.dev
+DOMAIN-SUFFIX,qodo.ai
+DOMAIN-SUFFIX,sourcery.ai
+
+# Search and research
+DOMAIN-SUFFIX,consensus.app
+DOMAIN-SUFFIX,elicit.com
+DOMAIN-SUFFIX,exa.ai
+DOMAIN-SUFFIX,felo.ai
+DOMAIN-SUFFIX,firecrawl.dev
+DOMAIN-SUFFIX,scispace.com
+DOMAIN-SUFFIX,scite.ai
+DOMAIN-SUFFIX,tavily.com
+
+# Models and agents
+DOMAIN-SUFFIX,baseten.co
+DOMAIN-SUFFIX,blackbox.ai
+DOMAIN-SUFFIX,browser-use.com
+DOMAIN-SUFFIX,chatbase.com
+DOMAIN-SUFFIX,featherless.ai
+DOMAIN-SUFFIX,hyperbolic.ai
+DOMAIN-SUFFIX,langfuse.com
+DOMAIN-SUFFIX,mem0.ai
+DOMAIN-SUFFIX,mindstudio.ai
+DOMAIN-SUFFIX,parasail.io
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,siliconflow.com
+
+# Image and video
+DOMAIN-SUFFIX,d-id.com
+DOMAIN-SUFFIX,getimg.ai
+DOMAIN-SUFFIX,hedra.com
+DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,nightcafe.studio
+DOMAIN-SUFFIX,pixai.art
+DOMAIN-SUFFIX,pixpix.com
+DOMAIN-SUFFIX,tensor.art
+
+# Speech and AI media detection
+DOMAIN-SUFFIX,assemblyai.com
+DOMAIN-SUFFIX,resemble.ai
+DOMAIN-SUFFIX,rev.ai
+DOMAIN-SUFFIX,wellsaid.io
