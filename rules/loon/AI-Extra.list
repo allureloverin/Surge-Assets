@@ -1,5 +1,7 @@
-# AI-Extra | Loon Remote Rule | 44 entries
-# AI products, model services and developer tools. Use the same AI policy.
+# AI-Extra | Loon | 154 rules
+# Use after https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/AI.list
+# Selected additions from https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/AIGC.list
+# Exact hosts avoid overlap with existing Repcz service endpoints.
 
 # Assistants
 DOMAIN-SUFFIX,abacus.ai
@@ -56,3 +58,125 @@ DOMAIN-SUFFIX,assemblyai.com
 DOMAIN-SUFFIX,resemble.ai
 DOMAIN-SUFFIX,rev.ai
 DOMAIN-SUFFIX,wellsaid.io
+
+# Loon additions: Assistants and search
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,poecdn.net
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,duck.ai
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,pi.ai
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
+DOMAIN-SUFFIX,you.com
+
+# Loon additions: Developer tools
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,cline.bot
+DOMAIN-SUFFIX,continue.dev
+DOMAIN-SUFFIX,coderabbit.ai
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,tabnine.com
+DOMAIN-SUFFIX,ampcode.com
+DOMAIN-SUFFIX,context7.com
+DOMAIN-SUFFIX,deepwiki.com
+
+# Loon additions: Models and inference
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,replicateassets.com
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.media
+DOMAIN-SUFFIX,fal.run
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,bfl.ai
+DOMAIN-SUFFIX,voyageai.com
+DOMAIN-SUFFIX,minimax.io
+
+# Loon additions: Image and video
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,pixverse.ai
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,cdn-luma.com
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,recraft.ai
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,firefly.adobe.com
+DOMAIN-SUFFIX,firefly.adobe.io
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+
+# Loon additions: Music and speech
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabsusercontent.com
+DOMAIN-SUFFIX,elevenmusic.io
+DOMAIN-SUFFIX,deepgram.com
+DOMAIN-SUFFIX,fish.audio
+DOMAIN-SUFFIX,cartesia.ai
+DOMAIN-SUFFIX,murf.ai
+DOMAIN-SUFFIX,stableaudio.com
+
+# Loon additions: Dedicated hosts
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-reports.github.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,windsurf.com
+DOMAIN,www.windsurf.com
+DOMAIN,codeium.com
+DOMAIN,www.codeium.com
