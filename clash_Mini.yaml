@@ -107,6 +107,14 @@ proxy-groups:
   - 日本节点
   - 美国节点
   icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/OpenAI.png
+- name: 加密货币
+  type: select
+  proxies:
+  - 妙妙屋X
+  - 香港节点
+  - 日本节点
+  - 美国节点
+  icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Cryptocurrency_3.png
 - name: 苹果服务
   type: select
   proxies:
@@ -156,6 +164,22 @@ rule-providers:
     proxy: 妙妙屋X
     url: https://raw.githubusercontent.com/Rabbit-Spec/Clash/Master/Rules/AIGC.yaml
     path: ./RuleSet/AIGC.yaml
+  AI-Extra:
+    type: http
+    behavior: classical
+    interval: 86400
+    format: yaml
+    proxy: 妙妙屋X
+    url: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/rules/clash/AI-Extra.yaml
+    path: ./RuleSet/AI-Extra.yaml
+  Crypto:
+    type: http
+    behavior: classical
+    interval: 86400
+    format: yaml
+    proxy: 妙妙屋X
+    url: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/rules/clash/Crypto.yaml
+    path: ./RuleSet/Crypto.yaml
   Apple:
     type: http
     behavior: classical
@@ -199,6 +223,8 @@ rule-providers:
 rules:
 - RULE-SET,LAN,DIRECT
 - RULE-SET,AIGC,AI服务
+- RULE-SET,AI-Extra,AI服务
+- RULE-SET,Crypto,加密货币
 - RULE-SET,Apple,苹果服务
 - RULE-SET,GlobalMedia,国外媒体
 - RULE-SET,Proxy,妙妙屋X
