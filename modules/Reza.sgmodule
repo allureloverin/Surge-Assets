@@ -1,0 +1,12 @@
+#!name=Telegram跳转Reza
+#!desc=公开用户名和机器人链接跳转至 Reza，邀请链接、消息链接及其他特殊路径原样打开。
+#!version=2026-12-25
+#!openUrl=https://github.com/RegramDev/Regram-ios
+# Adapted from Squarelan/Proxy-Configuration — https://github.com/Squarelan/Proxy-Configuration/blob/main/Surge/Swiftgram.sgmodule
+
+[URL Rewrite]
+^(?:https?:\/\/)?t\.me\/(?!(?:addemoji|addlist|addstickers|addstyle|addtheme|auction|auth|boost|call|confirmphone|contact|giftcode|invoice|joinchat|login|proxy|setlanguage|share|socks)(?:[?\/]|$))([A-Za-z][A-Za-z0-9_]{2,30}[A-Za-z0-9])\/?\?([^\s]+)$ reza://resolve?domain=$1&$2 302
+^(?:https?:\/\/)?t\.me\/(?!(?:addemoji|addlist|addstickers|addstyle|addtheme|auction|auth|boost|call|confirmphone|contact|giftcode|invoice|joinchat|login|proxy|setlanguage|share|socks)(?:[?\/]|$))([A-Za-z][A-Za-z0-9_]{2,30}[A-Za-z0-9])\/?$ reza://resolve?domain=$1 302
+
+[MITM]
+hostname = %APPEND% t.me
