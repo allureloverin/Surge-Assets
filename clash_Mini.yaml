@@ -105,6 +105,7 @@ proxy-groups:
   - 妙妙屋X
   - 香港节点
   - 日本节点
+  - 新加坡节点
   - 美国节点
   icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/OpenAI.png
 - name: 加密货币
@@ -113,6 +114,7 @@ proxy-groups:
   - 妙妙屋X
   - 香港节点
   - 日本节点
+  - 新加坡节点
   - 美国节点
   icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Cryptocurrency_3.png
 - name: 苹果服务
@@ -122,6 +124,7 @@ proxy-groups:
   - 妙妙屋X
   - 香港节点
   - 日本节点
+  - 新加坡节点
   - 美国节点
   icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Apple.png
 - name: 国外媒体
@@ -130,6 +133,7 @@ proxy-groups:
   - 妙妙屋X
   - 香港节点
   - 日本节点
+  - 新加坡节点
   - 美国节点
   icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/YouTube.png
 - name: 香港节点
@@ -142,6 +146,11 @@ proxy-groups:
   include-all-proxies: true
   filter: '(?i)🇯🇵|日本|东京|東京|大阪|Japan|Tokyo|Osaka|(^|[^a-z])JPN?([^a-z]|$)'
   icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Japan.png
+- name: 新加坡节点
+  type: select
+  include-all-proxies: true
+  filter: '(?i)🇸🇬|新加坡|狮城|獅城|Singapore|(^|[^a-z])SGP?([^a-z]|$)'
+  icon: https://raw.githubusercontent.com/allureloverin/Surge-Assets/main/icons/Singapore.png
 - name: 美国节点
   type: select
   include-all-proxies: true
